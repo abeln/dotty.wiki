@@ -1,4 +1,5 @@
-![project logo](https://imgur.com/a/B1euvn8)
+![project logo](https://i.imgur.com/587FGRs.png)
+
 Scala with explicit nulls
 =========================
 This is a version of the [Dotty](http://dotty.epfl.ch/) compiler where Scala reference types are _non-nullable_ by default.
@@ -9,7 +10,7 @@ Features
 ========
 ✅ = done | 🔶 = in progress | 🔴 = planned
 
-* 🔶 Initial version
+### 🔶 Initial version
   - ✅ `Null` is not a subtype of reference types 
     ```
     val x: String = null // no longer compiles
@@ -34,7 +35,7 @@ Features
   - 🔶 Dotty bootstraps with explicit nulls
   - 🔶 PR to Dotty team
 
-* 🔴 Feature complete
+### 🔴 Feature complete
   - Flow-sensitive type inference
     ```
     val x: String|Null = ???
