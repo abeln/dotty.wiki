@@ -8,32 +8,32 @@ Features
 ========
 ✅ = done | 🔶 = in progress | 🔴 = planned
 
-* [🔶] Initial version
-  - [✅] `Null` is not a subtype of reference types 
+* 🔶 Initial version
+  - ✅ `Null` is not a subtype of reference types 
     ```
     val x: String = null // no longer compiles
     ```
-  - [✅] Nullability is expressible via union types
+  - ✅ Nullability is expressible via union types
     ```
     val x: String|Null = null // ok
     ```
-  - [🔶] Scala "nullifies" types that come from Java (argument types and method argument _and_ return types)
+  - 🔶 Scala "nullifies" types that come from Java (argument types and method argument _and_ return types)
     ```
     nullify(T)    -> T|JavaNull                      (if T is not generic)
     nullify(C[T]) -> C[nullify(T)|JavaNull]|JavaNull (if T is generic)
     ```
-  - [✅] The `JavaNull` type is "transparent" w.r.t field selections:
+  - ✅ The `JavaNull` type is "transparent" w.r.t field selections:
     ```
     val x: Person = ??? // Person is defined in Java
     val y = x.getName() // inferred type is String|JavaNull
     y.length() // type-checks, because JavaNull is "transparent"
                // can also throw NPE
     ```
-  - [🔶] Positive, negative, and run tests pass
-  - [🔶] Dotty bootstraps with explicit nulls
-  - [🔶] PR to Dotty team
+  - 🔶 Positive, negative, and run tests pass
+  - 🔶 Dotty bootstraps with explicit nulls
+  - 🔶 PR to Dotty team
 
-* [🔴] Feature complete
+* 🔴 Feature complete
   - Flow-sensitive type inference
     ```
     val x: String|Null = ???
