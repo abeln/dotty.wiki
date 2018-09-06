@@ -1,3 +1,4 @@
+![project logo](https://imgur.com/a/B1euvn8)
 Scala with explicit nulls
 =========================
 This is a version of the [Dotty](http://dotty.epfl.ch/) compiler where Scala reference types are _non-nullable_ by default.
