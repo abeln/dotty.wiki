@@ -21,6 +21,8 @@ Features
     ```
   - 🔶 Scala "nullifies" types that come from Java (argument types and method argument _and_ return types)
     ```
+    val x = "abc".substring(2) // x has type String|JavaNull    
+
     nullify(T)    -> T|JavaNull                      (if T is not generic)
     nullify(C[T]) -> C[nullify(T)|JavaNull]|JavaNull (if T is generic)
     ```
@@ -32,16 +34,24 @@ Features
                // can also throw NPE
     ```
   - 🔶 Positive, negative, and run tests pass
-  - 🔶 Dotty bootstraps with explicit nulls
-  - 🔶 PR to Dotty team
-
-### 🔴 Feature complete
-  - Flow-sensitive type inference
+  - 🔶 Basic flow-sensitive type inference
     ```
     val x: String|Null = ???
     if (x != null) {
       // x has type String here
     }
+    ```
+  - 🔶 Dotty bootstraps with explicit nulls
+  - 🔶 PR to Dotty team
+
+### 🔴 Feature complete
+  - More sophisticated type inference
+    ```
+    val x: String|Null = ???
+    if (x == null) {
+      return false
+    }
+    // x has type String here
     ```
   - Java @NotNull annotation recognized 
 
