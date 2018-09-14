@@ -23,8 +23,8 @@ Features
     ```
     val x = "abc".substring(2) // x has type String|JavaNull    
 
-    nullify(T)    -> T|JavaNull                      (if T is not generic)
-    nullify(C[T]) -> C[nullify(T)|JavaNull]|JavaNull (if T is generic)
+    nullify(T)    -> T|JavaNull             (if T is not generic)
+    nullify(C[T]) -> C[nullify(T)]|JavaNull (if T is generic)
     ```
   - ✅ The `JavaNull` type is "transparent" w.r.t field selections:
     ```
