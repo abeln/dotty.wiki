@@ -19,7 +19,7 @@ Features
     ```
     val x: String|Null = null // ok
     ```
-  - 🔶 Scala "nullifies" types that come from Java (argument types and method argument _and_ return types)
+  - ✅ Scala "nullifies" types that come from Java (argument types and method argument _and_ return types)
     ```
     val x = "abc".substring(2) // x has type String|JavaNull    
 
