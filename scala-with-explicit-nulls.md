@@ -34,15 +34,15 @@ Features
                // can also throw NPE
     ```
   - 🔶 Positive, negative, and run tests pass
-  - 🔶 Basic flow-sensitive type inference
+  - 🔴 Basic flow-sensitive type inference
     ```
     val x: String|Null = ???
     if (x != null) {
       // x has type String here
     }
     ```
-  - 🔶 Dotty bootstraps with explicit nulls
-  - 🔶 PR to Dotty team
+  - 🔴 Dotty bootstraps with explicit nulls
+  - 🔴 PR to Dotty team
 
 ### 🔴 Feature complete
   - More sophisticated type inference
