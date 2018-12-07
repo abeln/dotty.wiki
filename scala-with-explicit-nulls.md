@@ -44,7 +44,7 @@ Features
     ```
     if (x != null && x.length > 0) {} // x.length types, even though x declared as String|Null
     ```
-    We also support `||s`
+    We also support `||`s
     ```
     if (x == null || x.length == 0) {
     } else {
