@@ -33,26 +33,31 @@ Features
     y.length() // type-checks, because JavaNull is "transparent"
                // can also throw NPE
     ```
-  - 🔶 Positive, negative, and run tests pass
-  - 🔴 Basic flow-sensitive type inference
+  - ✅ Basic flow-sensitive type inference
     ```
     val x: String|Null = ???
     if (x != null) {
       // x has type String here
     }
     ```
+    Also propagated inside the condition
+    ```
+    if (x != null && x.length > 0) {} // x.length types, even though x declared as String|Null
+    ```
+    We also support ||s
+    ```
+    if (x == null || x.length == 0) {
+    } else {
+      // x has type String here
+    } 
+    ```
+  - 🔶 Positive, negative, and run tests pass
+  - 🔴 Java @NotNull annotation recognized 
   - 🔴 Dotty bootstraps with explicit nulls
   - 🔴 PR to Dotty team
 
 ### 🔴 Feature complete
-  - More sophisticated type inference
-    ```
-    val x: String|Null = ???
-    if (x == null) {
-      return false
-    }
-    // x has type String here
-    ```
-  - Java @NotNull annotation recognized 
+  - TBD
+
 
 
