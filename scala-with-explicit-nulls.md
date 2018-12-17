@@ -33,7 +33,7 @@ Features
     y.length() // type-checks, because JavaNull is "transparent"
                // can also throw NPE
     ```
-  - ✅ Basic flow-sensitive type inference
+  - ✅ Basic flow-sensitive type inference (missing: TASTy support https://github.com/abeln/dotty/issues/7#issuecomment-445057335)
     ```
     val x: String|Null = ???
     if (x != null) {
