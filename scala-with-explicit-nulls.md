@@ -1,10 +1,14 @@
 ![project logo](https://i.imgur.com/587FGRs.png)
 
-Scala with explicit nulls
+Scala with Explicit Nulls
 =========================
 This is a version of the [Dotty](http://dotty.epfl.ch/) compiler where Scala reference types are _non-nullable_ by default.
 
 This means that `val x: String = null` no longer type-checks. Instead, you can use [union types](https://dotty.epfl.ch/docs/reference/union-types.html) to get nullability back: `val x: String|Null = null`.
+
+Design Doc
+==========
+https://gist.github.com/abeln/9f79774bac111d99b3ae2cb9016a33e6
 
 Features
 ========
