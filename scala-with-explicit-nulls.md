@@ -56,7 +56,7 @@ Features
     } 
     ```
   - 🔶 Positive, negative, and run tests pass
-  - 🔴 Binary compatibility (details in https://github.com/abeln/dotty/issues/16)
+  - ✅ Binary compatibility (details in https://github.com/abeln/dotty/issues/16)
   - 🔴 Java @NotNull annotation recognized 
   - 🔴 Dotty bootstraps with explicit nulls
   - 🔴 PR to Dotty team
